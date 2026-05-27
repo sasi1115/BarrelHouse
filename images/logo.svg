@@ -1,0 +1,23 @@
+
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8D77B"/>
+      <stop offset="50%" stop-color="#D4A437"/>
+      <stop offset="100%" stop-color="#8B5E1A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Barrel Body -->
+  <path d="M60 40C80 30 120 30 140 40V160C120 170 80 170 60 160V40Z" fill="url(#gold)"/>
+
+  <!-- Barrel Rings -->
+  <rect x="50" y="55" width="100" height="10" rx="5" fill="#2B1A08"/>
+  <rect x="50" y="95" width="100" height="10" rx="5" fill="#2B1A08"/>
+  <rect x="50" y="135" width="100" height="10" rx="5" fill="#2B1A08"/>
+
+  <!-- Side Curves -->
+  <path d="M60 40C70 70 70 130 60 160" stroke="#2B1A08" stroke-width="6" stroke-linecap="round"/>
+  <path d="M140 40C130 70 130 130 140 160" stroke="#2B1A08" stroke-width="6" stroke-linecap="round"/>
+</svg>
+

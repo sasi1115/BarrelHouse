@@ -1,0 +1,167 @@
+/* nav bar */
+
+.navbar{
+    width:100%;
+    height:80px;
+    padding:0 60px;
+
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+
+    background:rgba(0,0,0,0.55);
+    backdrop-filter:blur(12px);
+
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+}
+
+/* logo */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+}
+
+.logo img{
+    width:45px;
+    height:45px;
+}
+
+.logo span{
+    color:#d4a437;
+    font-size:24px;
+    font-weight:700;
+    letter-spacing:3px;
+    font-family:serif;
+}
+
+/* link */
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+    list-style:none;
+}
+
+.nav-links li{
+    position:relative;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+
+    font-size:16px;
+    font-weight:500;
+
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#d4a437;
+}
+
+/* drop-down */
+.dropdown-menu{
+    position:absolute;
+    top:100%;
+    left:0;
+
+    min-width:180px;
+
+    background:#111;
+    border-radius:12px;
+
+    padding:12px 0;
+
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(10px);
+
+    transition:0.3s;
+
+    list-style:none;
+}
+
+
+.dropdown{
+    padding-bottom:15px;
+}
+
+.dropdown:hover .dropdown-menu{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+}
+
+.dropdown-menu li{
+    padding:12px 20px;
+}
+
+.dropdown-menu li a{
+    color:white;
+}
+
+.dropdown-menu li:hover{
+    background:#1e1e1e;
+}
+
+/* ===== RIGHT SIDE ===== */
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+/* ===== BUTTONS ===== */
+
+.theme-btn,
+.rtl-btn,
+.login-btn{
+
+    height:42px;
+    padding:0 18px;
+
+    border:none;
+    border-radius:30px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+/* THEME BUTTON */
+
+.theme-btn{
+    width:42px;
+    background:#1e1e1e;
+    color:white;
+}
+
+/* RTL BUTTON */
+
+.rtl-btn{
+    background:#1e1e1e;
+    color:white;
+}
+
+/* LOGIN BUTTON */
+
+.login-btn{
+    background:transparent;
+    border:1px solid #d4a437;
+    color:#d4a437;
+}
+
+.login-btn:hover{
+    background:#d4a437;
+    color:black;
+}
